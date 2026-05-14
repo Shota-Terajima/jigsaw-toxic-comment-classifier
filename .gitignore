@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Model weights (too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Data files (too large; also someone else's dataset)
+*.csv
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
